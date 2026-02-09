@@ -53,6 +53,6 @@ npm run deploy
 
 4. In your GitHub repo settings -> Pages, set the source to `gh-pages` branch (if not set automatically).
 
-Notes:
+Notes: 
 - The Vite `base` is already set to `./` to allow relative asset paths on GitHub Pages.
 - If your repository has a project page path (username.github.io/repo), this setup will work. For user/organization pages (username.github.io) you may want `base: '/'` instead.
